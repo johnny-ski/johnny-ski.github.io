@@ -35,3 +35,14 @@ https://www.youtube.com/watch?v=N-KW_-4i0us
 Vince Gill and Benny G Perform "Whenever You Come Around" | Live at the Grand Ole Opry
 
 Note: the intro might just be the last 8 bars of the verse
+
+Scale degrees/numbers for high harmony:
+
+  5  5   5   4   4   4     4  3  2   1   1
+  I get weak at the knees and I lose my breath
+  
+  4  5  6  5   5         3   3     2     2    1  1    1    1   1
+  Oh I try to speak but the words won't come I'm so scared to death
+
+       5    1   1   5   5    4      x    x    x    5  5   3   4    
+  And when you smi-ile that smile, the world turns up-si-ide down
