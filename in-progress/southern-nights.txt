@@ -3,11 +3,22 @@ Southern Nights – Glen Campbell
 Intro:
 E E E E
 
-On the last bar of the intro there is a descending run of 8th notes on the treble strings
-G F# E D B A# A G E
+On the last bar of the intro there is a descending run
+of 8th notes on the treble strings
+
+     G  F# E  D  B  A# A  G  E
+
+e----3--2--0--------------------
+B-------------3--0--------------
+G-------------------3--2--0-----
+D----------------------------2--
 
 And simultaneously an ascending run on the bass strings
-F# G# A A# B C# D D# E
+
+     F# G# A  A# B  C# D  D# E
+D----------------------0--1--2--
+A----------0--1--2--4-----------
+E----2--4-----------------------
 
 Jerry Reed plays the two runs together
 
